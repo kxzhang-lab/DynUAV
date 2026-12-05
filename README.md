@@ -68,7 +68,7 @@ Expected test-set layout:
 
 We release our trained detection model for DynUAV to support generating detections and further research.
 
-- Download: [Google Drive](https://drive.google.com/file/d/1eRIxG9OSzC1b9ih-tR081CuRCFXPPos6/view?usp=sharing)
+- Download: [Google Drive](https://drive.google.com/file/d/1NhXus1AXf5cmNx8IH5sxkmHvuLv-QQ4N/view?usp=sharing)
 
 The detection model is optional for reproducing the reported TrackTrack results: you can directly use the precomputed detections and ReID embeddings described below without running the detector again.
 
