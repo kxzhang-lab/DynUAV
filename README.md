@@ -40,6 +40,7 @@ Install PyTorch according to your own CUDA version.
 
 Download DynUAV from:
 
+- Hugging Face: [riverjh/DynUAV](https://huggingface.co/datasets/riverjh/DynUAV)
 - Baidu Netdisk: [DynUAV](https://pan.baidu.com/share/init?surl=ExzMaawct6Igwpi34aiDXQ&pwd=FFLU) (code: `FFLU`)
 
 
@@ -54,6 +55,7 @@ Expected test-set layout:
 ```text
 {DYN_UAV_ROOT}/test
 |-- 004
+|   |-- det
 |   |-- img1
 |   |-- gt
 |-- 009
@@ -64,13 +66,17 @@ Expected test-set layout:
 |-- 067
 ```
 
-## Pretrained Detection Model
+## Detection Results
 
-We release our trained detection model for DynUAV to support generating detections and further research.
+If you would like to use DynUAV to test your own model, we have also provided detection results for the test set, which can be found in the `det` folder. The results in `det.txt` follow the MOT format, with coordinates represented as [top-left X, top-left Y, width, height].
+
+Here is the trained detection model for DynUAV.
 
 - Download: [Google Drive](https://drive.google.com/file/d/1NhXus1AXf5cmNx8IH5sxkmHvuLv-QQ4N/view?usp=sharing)
 
-The detection model is optional for reproducing the reported TrackTrack results: you can directly use the precomputed detections and ReID embeddings described below without running the detector again.
+The detection model is optional for reproducing the reported TrackTrack results: you can directly use the precomputed detections and ReID embeddings described below.
+
+
 
 ## Precomputed Features
 
@@ -80,7 +86,7 @@ To make reproduction simple, we provide:
 FastReID/dyn.pickle
 ```
 
-This file contains the DynUAV detections and ReID embeddings used by our TrackTrack baseline. We generated it following the original TrackTrack-style detection and FastReID feature extraction pipeline; YOLOX and FastReID details are therefore not required for reproducing the reported tracking result.
+This file contains the DynUAV detections and ReID embeddings used by our TrackTrack baseline. We generated it following the original TrackTrack-style detection and FastReID feature extraction pipeline.
 
 Because `dyn.pickle` is large, it is intentionally excluded from Git. Please download it from [Google Drive](https://drive.google.com/file/d/1aOONn_-1u6tgc0n-VvVViiGWmg4nZ7bZ/view?usp=sharing) and place it at `FastReID/dyn.pickle`.
 
