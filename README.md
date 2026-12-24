@@ -68,7 +68,7 @@ Expected test-set layout:
 
 ## Detection Results
 
-If you would like to use DynUAV to test your own model, we have also provided detection results for the test set, which can be found in the `det` folder. The results in `det.txt` follow the MOT format, with coordinates represented as [top-left X, top-left Y, width, height].
+If you would like to use DynUAV to test your own model, we have also provided detection results for the test set, which can be found in the `det` folder in each sequence. The results in `det.txt` follow the MOT format, with coordinates represented as [top-left X, top-left Y, width, height].
 
 Here is the trained detection model for DynUAV.
 
