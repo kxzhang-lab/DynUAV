@@ -42,13 +42,6 @@ YOLOX/YOLOX_outputs/
 *.tar.gz
 *.zip
 
-# Keep placeholder files for expected artifact folders.
-!YOLOX/weights/
-!YOLOX/weights/empty
-!YOLOX/jsons/
-!YOLOX/jsons/empty
-!FastReID/weights/
-!FastReID/weights/empty
 
 # Local scratch scripts from development.
 1.py
